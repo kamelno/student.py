@@ -1,72 +1,19 @@
-# Student Management System
+# Student Records — Python OOP Exercise
 
-A student management system built with Python OOP for managing student records and grades.
+A proposed beginner exercise for representing student records and calculating grade summaries.
 
-## Features
+> **Implementation status:** the tracked `student.py` file is empty. Student creation, grade entry, average calculation, deletion, and the interactive menu are not implemented. This repository is not currently runnable.
 
-- ✓ Add and delete students
-- ✓ Record grades for students
-- ✓ Calculate grade averages
-- ✓ View all students and their averages
-- ✓ View individual student information
+## Intended learning goals
 
-## Requirements
+- Model a student and a collection of students.
+- Validate grades and calculate averages.
+- Add tests for empty grade lists, invalid grades, and unknown student IDs.
 
-- Python 3.8+
+## Run and test
 
-## Installation
+There is currently no implementation to run and no test suite.
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/student-management-system.git
-cd student-management-system
+## Suggested next steps
 
-# Run the program
-python student.py
-```
-
-## Usage
-
-```bash
-python student.py
-```
-
-Use the interactive menu to manage students and grades.
-
-## Project Structure
-
-```
-student-management-system/
-├── student.py
-├── README.md
-└── .gitignore
-```
-
-## Example
-
-```
-1. Add new student
-2. Add grade to student
-3. Show student information
-4. Show all students
-5. Delete student
-6. Exit
-
-Choose (1-6): 1
-Student name: Ahmed
-Student ID: 001
-Student added: Ahmed
-
-Choose (1-6): 2
-Student ID: 001
-Grade: 85
-Grade added: 85
-```
-
-## License
-
-MIT License
-
-## Author
-
-Your Name
+Implement the in-memory data model and tests before adding persistence or a user interface. Student information can be sensitive; use fictional sample records only and do not deploy this exercise with real student data.
